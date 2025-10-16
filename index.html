@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spooky Scary Coin ($SPOOKY)</title>
+    <link rel="icon" type="image/x-icon" href="https://static.photos/halloween/200x200/666">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.fog.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Creepster&family=Rubik+Mono+One&display=swap');
+        .glow-text {
+            text-shadow: 0 0 10px #ff6d00, 0 0 20px #ff6d00, 0 0 30px #ff6d00;
+        }
+        .glow-box {
+            box-shadow: 0 0 15px #ff6d00;
+        }
+        .skeleton-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-black text-orange-400 font-sans overflow-x-hidden">
+    <!-- Vanta.js Fog Background -->
+    <div id="vanta-bg" class="fixed inset-0 z-0"></div>
+
+    <!-- Navigation -->
+    <nav class="relative z-50 bg-black bg-opacity-80 border-b border-orange-600">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <img src="https://static.photos/halloween/200x200/666" alt="Spooky Logo" class="h-12 w-12 rounded-full glow-box">
+                    <span class="ml-3 text-2xl font-bold glow-text" style="font-family: 'Creepster', cursive;">$SPOOKY</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-orange-300 hover:text-orange-500 transition">About</a>
+                    <a href="#howtobuy" class="text-orange-300 hover:text-orange-500 transition">How to Buy</a>
+                    <a href="#token" class="text-orange-300 hover:text-orange-500 transition">Token Info</a>
+                    <a href="#community" class="text-orange-300 hover:text-orange-500 transition">Community</a>
+                </div>
+                <button class="md:hidden text-orange-400 focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative z-10 min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 glow-text" style="font-family: 'Creepster', cursive;">
+                SPOOKY SCARY COIN
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-bold mb-8 glow-text">
+                The Skeletons Are Marching on the Blockchain!
+            </h2>
+            
+            <div class="flex justify-center mb-12 skeleton-animation">
+                <img src="https://static.photos/halloween/640x360/13" alt="Dancing Skeleton" class="h-64 w-auto">
+            </div>
+            
+            <button class="bg-orange-600 hover:bg-orange-700 text-black font-bold py-4 px-8 rounded-full text-xl pulse glow-box">
+                BUY NOW ON PUMP.FUN
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="relative z-10 py-20 bg-black bg-opacity-70">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center glow-text" style="font-family: 'Creepster', cursive;">
+                ABOUT $SPOOKY
+            </h2>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <p class="text-xl mb-8 text-orange-300">
+                        Spooky Scary Coin is a Halloween-inspired meme token born from the viral "Spooky Scary Skeletons" trend. 
+                        A fusion of humor, community, and spooky vibes — it's time to rattle the crypto world with our skeleton army!
+                    </p>
+                    <div class="flex justify-center lg:justify-start">
+                        <button class="bg-orange-600 hover:bg-orange-700 text-black font-bold py-3 px-6 rounded-full text-lg glow-box">
+                            JOIN THE SKELETON ARMY
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="relative overflow-hidden rounded-xl glow-box" style="padding-bottom: 56.25%;">
+                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/sVjk5nrb_lI?autoplay=1&mute=1&loop=1&controls=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Buy Section -->
+    <section id="howtobuy" class="relative z-10 py-20 bg-black bg-opacity-70">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center glow-text" style="font-family: 'Creepster', cursive;">
+                HOW TO BUY $SPOOKY
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-orange-900 bg-opacity-40 p-8 rounded-xl border border-orange-600 transform hover:scale-105 transition duration-500 glow-box hover:glow-box">
+                    <div class="text-6xl text-center mb-6">1</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Connect Wallet</h3>
+                    <p class="text-orange-300">Set up a crypto wallet like Phantom or MetaMask and connect to the Solana network.</p>
+                </div>
+                
+                <div class="bg-orange-900 bg-opacity-40 p-8 rounded-xl border border-orange-600 transform hover:scale-105 transition duration-500 glow-box hover:glow-box">
+                    <div class="text-6xl text-center mb-6">2</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Find $SPOOKY</h3>
+                    <p class="text-orange-300">Go to Pump.fun and search for "Spooky Scary Coin" or our token address.</p>
+                </div>
+                
+                <div class="bg-orange-900 bg-opacity-40 p-8 rounded-xl border border-orange-600 transform hover:scale-105 transition duration-500 glow-box hover:glow-box">
+                    <div class="text-6xl text-center mb-6">3</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Buy & Hold</h3>
+                    <p class="text-orange-300">Swap SOL for $SPOOKY and join our spooky movement to the moon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Token Info Section -->
+    <section id="token" class="relative z-10 py-20 bg-black bg-opacity-70">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center glow-text" style="font-family: 'Creepster', cursive;">
+                TOKEN INFORMATION
+            </h2>
+            
+            <div class="max-w-3xl mx-auto bg-orange-900 bg-opacity-40 p-8 rounded-xl border border-orange-600 glow-box">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Token Details</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i data-feather="hash" class="mr-3 text-orange-400"></i>
+                                <span>Name: Spooky Scary Coin</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="dollar-sign" class="mr-3 text-orange-400"></i>
+                                <span>Symbol: $SPOOKY</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="link" class="mr-3 text-orange-400"></i>
+                                <span>Chain: Solana</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Important Links</h3>
+                        <div class="space-y-4">
+                            <a href="#" class="flex items-center text-orange-300 hover:text-orange-500 transition">
+                                <i data-feather="external-link" class="mr-3"></i>
+                                Pump.fun Page (Coming Soon)
+                            </a>
+                            <a href="#" class="flex items-center text-orange-300 hover:text-orange-500 transition">
+                                <i data-feather="bar-chart-2" class="mr-3"></i>
+                                DexScreener (Coming Soon)
+                            </a>
+                            <a href="#" class="flex items-center text-orange-300 hover:text-orange-500 transition">
+                                <i data-feather="file-text" class="mr-3"></i>
+                                Contract Address (Coming Soon)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="relative z-10 py-20 bg-black bg-opacity-70">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12 glow-text" style="font-family: 'Creepster', cursive;">
+                JOIN THE SKELETON ARMY
+            </h2>
+            
+            <p class="text-xl mb-12 max-w-3xl mx-auto text-orange-300">
+                The skeletons are rising! Join our community across social platforms to stay updated with the latest $SPOOKY news, memes, and spooky surprises.
+            </p>
+            
+            <div class="flex justify-center space-x-6 mb-16">
+                <a href="#" class="h-16 w-16 rounded-full bg-orange-600 hover:bg-orange-700 flex items-center justify-center glow-box hover:glow-box transition">
+                    <i data-feather="twitter" class="h-8 w-8"></i>
+                </a>
+                <a href="#" class="h-16 w-16 rounded-full bg-orange-600 hover:bg-orange-700 flex items-center justify-center glow-box hover:glow-box transition">
+                    <i data-feather="send" class="h-8 w-8"></i>
+                </a>
+                <a href="#" class="h-16 w-16 rounded-full bg-orange-600 hover:bg-orange-700 flex items-center justify-center glow-box hover:glow-box transition">
+                    <i data-feather="youtube" class="h-8 w-8"></i>
+                </a>
+                <a href="#" class="h-16 w-16 rounded-full bg-orange-600 hover:bg-orange-700 flex items-center justify-center glow-box hover:glow-box transition">
+                    <i data-feather="message-square" class="h-8 w-8"></i>
+                </a>
+            </div>
+            
+            <div class="max-w-2xl mx-auto glow-box p-8 rounded-xl border border-orange-600">
+                <h3 class="text-2xl font-bold mb-4">Subscribe for Spooky Updates</h3>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-full bg-black bg-opacity-70 border border-orange-600 text-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500">
+                    <button class="bg-orange-600 hover:bg-orange-700 text-black font-bold py-3 px-6 rounded-full glow-box">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 py-12 bg-black border-t border-orange-600">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="https://static.photos/halloween/200x200/666" alt="Spooky Logo" class="h-10 w-10 rounded-full glow-box">
+                        <span class="ml-3 text-xl font-bold glow-text" style="font-family: 'Creepster', cursive;">$SPOOKY</span>
+                    </div>
+                </div>
+                
+                <div class="text-center mb-6 md:mb-0">
+                    <p class="text-orange-300 italic">
+                        "Join the Skeleton Army before the moonlight fades..."
+                    </p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-orange-400 hover:text-orange-600 transition">
+                        <i data-feather="github"></i>
+                    </a>
+                    <a href="#" class="text-orange-400 hover:text-orange-600 transition">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-orange-400 hover:text-orange-600 transition">
+                        <i data-feather="telegram"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-8 border-t border-orange-800 text-center text-orange-500">
+                <p>© 2025 Spooky Scary Coin. All rights reserved. Not financial advice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Elements -->
+    <div class="fixed top-20 left-10 z-0 opacity-20 skeleton-animation">
+        <img src="https://static.photos/halloween/200x200/42" alt="Floating Pumpkin" class="h-16 w-16">
+    </div>
+    <div class="fixed bottom-40 right-5 z-0 opacity-20 skeleton-animation" style="animation-delay: 1s;">
+        <img src="https://static.photos/halloween/200x200/88" alt="Floating Ghost" class="h-20 w-20">
+    </div>
+    <div class="fixed top-1/3 right-1/4 z-0 opacity-20 skeleton-animation" style="animation-delay: 2s;">
+        <img src="https://static.photos/halloween/200x200/77" alt="Floating Skull" class="h-12 w-12">
+    </div>
+
+    <script>
+        // Initialize Vanta.js fog effect
+        VANTA.FOG({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            highlightColor: 0xff6d00,
+            midtoneColor: 0x6b3500,
+            lowlightColor: 0x0,
+            baseColor: 0x0,
+            blurFactor: 0.60,
+            speed: 1.50
+        });
+
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
